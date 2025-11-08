@@ -12,7 +12,7 @@ const Customer = require('./models/Customer');
 
 // App init
 const app = express();
-
+//heloo
 // Middleware
 app.use(cors({
     origin: ["https://beamish-baklava-7a2363.netlify.app"],
